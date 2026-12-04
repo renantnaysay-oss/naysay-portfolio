@@ -1,0 +1,706 @@
+{% load static %}<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>{{ site.name }} | Personal Portfolio</title>
+    <meta
+      name="description"
+      content="{{ site.name }} — Student personal portfolio featuring my life as a student, hobbies (Basketball, Badminton, Singing, Dancing), design &amp; development toolkit, and contact."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="{{ site.name }} | Personal Portfolio" />
+    <meta
+      property="og:description"
+      content="{{ site.intro_greeting }} {{ site.intro_text }}"
+    />
+    <meta name="theme-color" content="#A7D8F0" />
+    <link rel="icon" href="{% static 'site/img/favicon.svg' %}" type="image/svg+xml" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "{{ site.name }}",
+        "jobTitle": "Student",
+        "email": "mailto:{{ site.email }}",
+        "telephone": "{{ site.phone_intl }}"
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <link rel="preload" as="image" href="{% static 'site/img/portrait-cutout.png' %}" />
+    <link rel="stylesheet" href="{% static 'site/css/site.css' %}?v=2" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- ============ CLEAN SOPHISTICATED NAVIGATION BAR ============ -->
+    <header class="topbar" id="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="#home" aria-label="{{ site.name }}, back to top">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span class="brand-copy">
+            <span class="brand-name">{{ site.name }}</span>
+            <span class="brand-sub">Personal Portfolio</span>
+          </span>
+        </a>
+
+        <nav class="nav-links" id="navMenu" aria-label="Primary Navigation">
+          <a href="#home" aria-current="true">Home</a>
+          <a href="#about">About</a>
+          <a href="#work">Work</a>
+          <a href="#toolkit">Toolkit</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a class="btn btn-navy btn-sm nav-cta" href="#contact">Get In Touch</a>
+          <button
+            class="menu-toggle"
+            id="menuBtn"
+            type="button"
+            aria-expanded="false"
+            aria-controls="navMenu"
+            aria-label="Toggle navigation menu"
+          >
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ============ HOME / HERO & INTRODUCTION SECTION ============ -->
+      <section class="hero" id="home" aria-label="Home and Introduction">
+        <div class="hero-ambient" aria-hidden="true"></div>
+
+        <div class="container hero-grid">
+          <!-- Left Editorial Typography & Introduction -->
+          <div class="hero-copy">
+            <div class="eyebrow-row reveal-hero" style="--d: 0ms">
+              <span class="eyebrow">INTRODUCTION</span>
+              <span class="status-pill">
+                <span class="status-dot" aria-hidden="true"></span>
+                {{ site.focus }}
+              </span>
+            </div>
+
+            <p class="hero-kicker reveal-hero" style="--d: 60ms">
+              Hello! Welcome to my <em>personal portfolio!</em>
+            </p>
+
+            <h1 class="display hero-title reveal-hero" style="--d: 120ms">
+              I'm <span class="name-highlight">{{ site.name }}</span>
+            </h1>
+
+            <p class="hero-statement reveal-hero" style="--d: 190ms">
+              {{ site.intro_text }}
+            </p>
+
+            <div class="hero-actions reveal-hero" style="--d: 260ms">
+              <a class="btn btn-navy" href="#work">
+                View My Work
+                <svg viewBox="0 0 16 16" aria-hidden="true">
+                  <path
+                    d="M3.5 8h9M8.5 4l4 4-4 4"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+              <a class="btn btn-outline" href="#contact">Get In Touch</a>
+              <a class="btn btn-ghost" href="#hobbies">Explore Hobbies</a>
+            </div>
+
+            <dl class="hero-meta reveal-hero" style="--d: 330ms">
+              <div class="hm-item">
+                <dt>Focus</dt>
+                <dd>Student Portfolio</dd>
+              </div>
+              <div class="hm-item">
+                <dt>Design</dt>
+                <dd>Figma · Photoshop · Video</dd>
+              </div>
+              <div class="hm-item">
+                <dt>Development</dt>
+                <dd>Django · JS · HTML · CSS</dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Right Prominent Personal Portrait -->
+          <div class="hero-Stage reveal-hero" style="--d: 150ms">
+            <div class="portrait-atelier" id="portraitFrame">
+              <div class="portrait-halo" aria-hidden="true"></div>
+              <div class="portrait-arch" aria-hidden="true"></div>
+              <div class="portrait-ring" aria-hidden="true"></div>
+              <img
+                class="portrait-img"
+                src="{% static 'site/img/portrait-cutout.png' %}"
+                width="960"
+                height="960"
+                alt="Portrait of {{ site.name }}"
+                fetchpriority="high"
+              />
+              <div class="floating-card fc-top">
+                <span class="fc-dot" aria-hidden="true"></span>
+                <div>
+                  <span class="fc-eyebrow">Always Learning</span>
+                  <strong>Open to New Experiences</strong>
+                </div>
+              </div>
+              <div class="floating-card fc-bottom">
+                <span class="fc-monogram" aria-hidden="true">RM</span>
+                <div>
+                  <strong class="display">{{ site.display_name }}</strong>
+                  <span>Student · Designer &amp; Developer</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ EDITORIAL INTRODUCTION PHILOSOPHY BAND ============ -->
+      <section class="philosophy-band" id="introduction" aria-label="Personal Statement">
+        <div class="container philosophy-inner" data-reveal>
+          <span class="eyebrow eyebrow-sky">Personal Philosophy</span>
+          <blockquote class="display philosophy-quote">
+            “{{ site.intro_statement }}”
+          </blockquote>
+          <div class="philosophy-meta">
+            <span>{{ site.name }}</span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span>Student Portfolio</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ABOUT ME & MY LIFE AS A STUDENT ============ -->
+      <section class="section" id="about" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <div>
+              <span class="eyebrow">ABOUT ME</span>
+              <h2 class="display section-title" id="about-heading">
+                My Life as a <em>Student</em>
+              </h2>
+            </div>
+            <p class="section-sub">
+              Focused on learning, building responsibility, and preparing for a bright future through hard work and a positive attitude.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <!-- Left Narrative Column: Preserving all 3 paragraphs & Student Pillars -->
+            <div class="about-narrative" data-reveal>
+              <div class="prose-card">
+                {% for paragraph in site.about_paragraphs %}
+                <p class="narrative-p{% if forloop.first %} narrative-lead{% endif %}">
+                  {{ paragraph }}
+                </p>
+                {% endfor %}
+              </div>
+
+              <div class="pillars-row" aria-label="Core student values">
+                {% for pillar in student_pillars %}
+                <article class="student-pillar">
+                  <div class="sp-top">
+                    <span class="sp-num">{{ pillar.num }}</span>
+                    <span class="sp-label">{{ pillar.label }}</span>
+                  </div>
+                  <h3 class="display sp-title">{{ pillar.title }}</h3>
+                  <p class="sp-text">{{ pillar.text }}</p>
+                </article>
+                {% endfor %}
+              </div>
+            </div>
+
+            <!-- Right Column: Student Dossier & Quick Profile Card -->
+            <aside class="dossier-card" data-reveal style="--d: 120ms" aria-label="Student Profile Snapshot">
+              <div class="dossier-header">
+                <div class="dossier-avatar">
+                  <img
+                    src="{% static 'site/img/portrait-sm.png' %}"
+                    width="480"
+                    height="480"
+                    loading="lazy"
+                    alt="{{ site.name }}"
+                  />
+                </div>
+                <div>
+                  <span class="dossier-badge">Owner Information</span>
+                  <h3 class="display dossier-name">{{ site.name }}</h3>
+                  <p class="dossier-role">Student · Design &amp; Web Development</p>
+                </div>
+              </div>
+
+              <dl class="dossier-list">
+                {% for fact in facts %}
+                <div class="dossier-row">
+                  <dt>{{ fact.label }}</dt>
+                  <dd>{{ fact.value }}</dd>
+                </div>
+                {% endfor %}
+                <div class="dossier-row">
+                  <dt>Contact Number</dt>
+                  <dd><a href="tel:{{ site.phone_intl }}">{{ site.phone }}</a></dd>
+                </div>
+                <div class="dossier-row">
+                  <dt>Email</dt>
+                  <dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd>
+                </div>
+              </dl>
+
+              <div class="dossier-footer">
+                <a class="btn btn-navy btn-sm btn-full" href="#contact">
+                  Send Me a Message
+                </a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ MY HOBBIES: ACTIVITIES I ENJOY ============ -->
+      <section class="section section-tinted" id="hobbies" aria-labelledby="hobbies-heading">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <div>
+              <span class="eyebrow">MY HOBBIES</span>
+              <h2 class="display section-title" id="hobbies-heading">
+                Activities I <em>Enjoy</em>
+              </h2>
+            </div>
+            <p class="section-sub">
+              {{ site.hobbies_intro }}
+            </p>
+          </div>
+
+          <!-- 4 Visually Engaging Image Cards with Consistent Image Treatments & Hover Effects -->
+          <div class="hobbies-grid" data-reveal style="--d: 80ms">
+            {% for h in hobbies %}
+            <article
+              class="hobby-card{% if forloop.first %} is-active{% endif %}"
+              data-hobby-card="{{ h.id }}"
+              data-num="{{ h.num }}"
+              data-name="{{ h.name }}"
+              data-subtitle="{{ h.subtitle }}"
+              data-tag="{{ h.tag }}"
+              data-text="{{ h.text }}"
+              data-image="{% static h.image %}"
+              tabindex="0"
+              role="button"
+              aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}"
+            >
+              <div class="hc-media">
+                <img
+                  src="{% static h.image %}"
+                  width="640"
+                  height="480"
+                  loading="lazy"
+                  alt="{{ h.name }} illustration"
+                />
+                <span class="hc-num">{{ h.num }}</span>
+                <span class="hc-tag">{{ h.tag }}</span>
+              </div>
+
+              <div class="hc-body">
+                <div class="hc-title-row">
+                  <h3 class="display hc-title">
+                    {{ h.name }}{% if h.alt_title %} <span class="hc-alt">({{ h.alt_title }})</span>{% endif %}
+                  </h3>
+                  <span class="hc-arrow" aria-hidden="true">↗</span>
+                </div>
+                <p class="hc-subtitle">{{ h.subtitle }}</p>
+                <p class="hc-text">{{ h.text }}</p>
+                <ul class="hc-chips" aria-label="{{ h.name }} highlights">
+                  {% for chip in h.highlights %}
+                  <li>{{ chip }}</li>
+                  {% endfor %}
+                </ul>
+              </div>
+            </article>
+            {% endfor %}
+          </div>
+
+          <!-- Interactive Featured Hobby Spotlight Bar -->
+          <div class="hobby-spotlight" id="hobbySpotlight" data-reveal style="--d: 140ms" aria-live="polite">
+            <div class="hs-visual">
+              <img
+                id="hsImage"
+                src="{% static hobbies.0.image %}"
+                width="640"
+                height="480"
+                alt="{{ hobbies.0.name }} spotlight illustration"
+              />
+            </div>
+            <div class="hs-content">
+              <div class="hs-meta">
+                <span class="hs-badge" id="hsTag">{{ hobbies.0.tag }}</span>
+                <span class="hs-number" id="hsNum">Hobby {{ hobbies.0.num }} / 04</span>
+              </div>
+              <h3 class="display hs-title" id="hsName">{{ hobbies.0.name }}</h3>
+              <p class="hs-sub" id="hsSubtitle">{{ hobbies.0.subtitle }}</p>
+              <p class="hs-desc" id="hsText">{{ hobbies.0.text }}</p>
+              <div class="hs-nav" role="tablist" aria-label="Switch featured hobby">
+                {% for h in hobbies %}
+                <button
+                  type="button"
+                  class="hs-pill{% if forloop.first %} active{% endif %}"
+                  data-hobby-pill="{{ h.id }}"
+                >
+                  {{ h.name }}
+                </button>
+                {% endfor %}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ WORK SECTION ============ -->
+      <section class="section" id="work" aria-labelledby="work-heading">
+        <div class="container">
+          <div class="work-header" data-reveal>
+            <div>
+              <span class="eyebrow">WORK</span>
+              <h2 class="display section-title" id="work-heading">
+                Selected <em>Projects</em> &amp; Studies
+              </h2>
+              <p class="section-sub">
+                A curated showcase of my web development builds, UI design explorations, and creative visual projects as a student.
+              </p>
+            </div>
+
+            <div class="filter-bar" role="group" aria-label="Filter projects by category">
+              <button type="button" class="filter-btn active" data-filter="all">All Work</button>
+              <button type="button" class="filter-btn" data-filter="development">Development</button>
+              <button type="button" class="filter-btn" data-filter="design">UI Design</button>
+              <button type="button" class="filter-btn" data-filter="creative">Creative Media</button>
+            </div>
+          </div>
+
+          <div class="work-grid">
+            {% for p in projects %}
+            <article
+              class="work-card"
+              data-category="{{ p.category }}"
+              data-reveal
+              style="--d: {% widthratio forloop.counter0 1 90 %}ms"
+            >
+              <div class="wc-media">
+                <img
+                  src="{% static p.image %}"
+                  width="1200"
+                  height="780"
+                  loading="lazy"
+                  alt="{{ p.name }} preview"
+                />
+                <span class="wc-badge">{{ p.category_label }}</span>
+                <span class="wc-num">{{ p.num }}</span>
+              </div>
+
+              <div class="wc-body">
+                <div class="wc-meta">
+                  <span class="wc-role">{{ p.role }}</span>
+                  <span class="wc-year">{{ p.year }}</span>
+                </div>
+                <h3 class="display wc-title">{{ p.name }}</h3>
+                <p class="wc-summary">{{ p.summary }}</p>
+
+                <div class="wc-footer">
+                  <button
+                    type="button"
+                    class="wc-trigger project-trigger"
+                    data-name="{{ p.name }}"
+                    data-role="{{ p.role }}"
+                    data-category="{{ p.category_label }}"
+                    data-text="{{ p.text }}"
+                    data-image="{% static p.image %}"
+                    data-tech="{{ p.tech }}"
+                    data-live="{{ p.live }}"
+                  >
+                    <span>Inspect Project</span>
+                    <svg viewBox="0 0 16 16" aria-hidden="true">
+                      <path
+                        d="M3.5 8h9M8.5 4l4 4-4 4"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+            {% endfor %}
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TOOLKIT SECTION (DESIGN & DEVELOPMENT CATEGORIES) ============ -->
+      <section class="section section-tinted" id="toolkit" aria-labelledby="toolkit-heading">
+        <div class="container">
+          <div class="section-head section-head-center" data-reveal>
+            <span class="eyebrow eyebrow-center">TOOLKIT &amp; SKILLS</span>
+            <h2 class="display section-title" id="toolkit-heading">
+              Design &amp; Development <em>Toolkit</em>
+            </h2>
+            <p class="section-sub">
+              Organized into Design and Development categories, featuring the applications and technologies I use to create visual interfaces and responsive websites.
+            </p>
+          </div>
+
+          <div class="toolkit-categories">
+            {% for cat in toolkit_categories %}
+            <div class="toolkit-group" data-reveal style="--d: {% widthratio forloop.counter0 1 110 %}ms">
+              <div class="tg-header">
+                <div>
+                  <span class="tg-badge">{{ cat.badge }}</span>
+                  <h3 class="display tg-title">{{ cat.title }}</h3>
+                </div>
+                <p class="tg-sub">{{ cat.subtitle }}</p>
+              </div>
+
+              <div class="tg-cards tg-cards-{{ cat.key }}">
+                {% for tool in cat.tools %}
+                <article class="tool-card">
+                  <div class="tc-top">
+                    <div class="tool-logo tone-{{ tool.key }}">
+                      {% include "portfolio/partials/glyph.html" with key=tool.key %}
+                    </div>
+                    <div>
+                      <h4 class="tc-name">{{ tool.name }}</h4>
+                      <span class="tc-role">{{ tool.role }}</span>
+                    </div>
+                  </div>
+                  <p class="tc-desc">{{ tool.description }}</p>
+                </article>
+                {% endfor %}
+              </div>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT SECTION ============ -->
+      <section class="section" id="contact" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="contact-shell" data-reveal>
+            <!-- Left Deep Navy Contact Information Panel -->
+            <div class="contact-aside">
+              <div>
+                <span class="eyebrow eyebrow-sky">CONTACT</span>
+                <h2 class="display contact-title" id="contact-heading">
+                  Let's start a <em>conversation</em>
+                </h2>
+                <p class="contact-lead">
+                  Feel free to reach out for school projects, creative collaborations, or friendly inquiries. I would love to hear from you!
+                </p>
+              </div>
+
+              <div class="contact-cards">
+                <div class="contact-item">
+                  <span class="ci-label">Email Address</span>
+                  <div class="ci-row">
+                    <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+                    <button
+                      type="button"
+                      class="copy-btn"
+                      data-copy="{{ site.email }}"
+                      aria-label="Copy email address"
+                    >
+                      Copy
+                    </button>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <span class="ci-label">Contact Number</span>
+                  <div class="ci-row">
+                    <a href="tel:{{ site.phone_intl }}">{{ site.phone }}</a>
+                    <button
+                      type="button"
+                      class="copy-btn"
+                      data-copy="{{ site.phone }}"
+                      aria-label="Copy contact number"
+                    >
+                      Copy
+                    </button>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <span class="ci-label">Owner &amp; Focus</span>
+                  <div class="ci-row">
+                    <span>{{ site.name }} · {{ site.focus }}</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Crisp White Functional Django Contact Form -->
+            <form
+              class="contact-form"
+              id="contactForm"
+              action="{% url 'contact' %}"
+              method="post"
+              novalidate
+            >
+              {% csrf_token %}
+              <div class="cf-header">
+                <span class="cf-eyebrow">Direct Message</span>
+                <h3 class="display cf-title">Send a Message</h3>
+                <p class="cf-sub">Powered by Django 5.0.4 &amp; SQLite</p>
+              </div>
+
+              <div class="cf-grid">
+                <label class="field">
+                  <span>Your Name <em>*</em></span>
+                  <input
+                    type="text"
+                    name="name"
+                    placeholder="e.g. Maria Santos"
+                    maxlength="100"
+                    autocomplete="name"
+                    required
+                    value="{{ form.name.value|default_if_none:'' }}"
+                  />
+                </label>
+
+                <label class="field">
+                  <span>Your Email <em>*</em></span>
+                  <input
+                    type="email"
+                    name="email"
+                    placeholder="you@example.com"
+                    maxlength="254"
+                    autocomplete="email"
+                    required
+                    value="{{ form.email.value|default_if_none:'' }}"
+                  />
+                </label>
+              </div>
+
+              <label class="field">
+                <span>Subject</span>
+                <input
+                  type="text"
+                  name="subject"
+                  placeholder="Project inquiry, collaboration, or hello"
+                  maxlength="150"
+                  value="{{ form.subject.value|default_if_none:'' }}"
+                />
+              </label>
+
+              <label class="field">
+                <span>Message <em>*</em></span>
+                <textarea
+                  name="message"
+                  rows="4"
+                  placeholder="Write your message for Renant here…"
+                  maxlength="2000"
+                  required
+                >{{ form.message.value|default_if_none:'' }}</textarea>
+              </label>
+
+              <!-- Honeypot field for bots -->
+              <input
+                class="hp"
+                type="text"
+                name="website"
+                tabindex="-1"
+                autocomplete="off"
+                aria-hidden="true"
+              />
+
+              <button class="btn btn-navy btn-full" type="submit">
+                <span>Send Message</span>
+                <svg viewBox="0 0 16 16" aria-hidden="true">
+                  <path
+                    d="M3.5 8h9M8.5 4l4 4-4 4"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+
+              {% if form.errors %}
+              <p class="form-status err" id="formStatus" role="status">
+                {% for field, errs in form.errors.items %}{{ errs.0 }} {% endfor %}
+              </p>
+              {% elif messages %}
+              <p class="form-status ok" id="formStatus" role="status">
+                {% for m in messages %}{{ m }}{% endfor %}
+              </p>
+              {% else %}
+              <p class="form-status" id="formStatus" role="status"></p>
+              {% endif %}
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ EDITORIAL FOOTER ============ -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <div>
+            <strong class="display">{{ site.name }}</strong>
+            <span>&copy; {% now "Y" %} · Student Personal Portfolio · Built with Django 5.0.4</span>
+          </div>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer Navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#hobbies">Hobbies</a>
+          <a href="#work">Work</a>
+          <a href="#toolkit">Toolkit</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <a class="back-top" href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <!-- ============ PROJECT DETAILS MODAL DIALOG ============ -->
+    <dialog class="project-dialog" id="projectDialog" aria-labelledby="pdName">
+      <button class="pd-close" id="pdClose" type="button" aria-label="Close project details">
+        &times;
+      </button>
+      <div class="pd-media">
+        <img id="pdImage" alt="" />
+      </div>
+      <div class="pd-body">
+        <span class="pd-role" id="pdRole"></span>
+        <h3 class="display pd-title" id="pdName"></h3>
+        <p class="pd-text" id="pdText"></p>
+        <ul class="pd-tags" id="pdTags"></ul>
+        <div class="pd-links" id="pdLinks"></div>
+      </div>
+    </dialog>
+
+    <script src="{% static 'site/js/site.js' %}?v=1" defer></script>
+  </body>
+</html>

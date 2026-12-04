@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F3FAFE"/>
+      <stop offset="0.55" stop-color="#D7EEFA"/>
+      <stop offset="1" stop-color="#A7D8F0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".46" r=".5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="micHead" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A7D8F0"/>
+      <stop offset=".5" stop-color="#5B89B5"/>
+      <stop offset="1" stop-color="#172B4D"/>
+    </linearGradient>
+    <linearGradient id="micBody" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#172B4D"/>
+      <stop offset="1" stop-color="#355986"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <circle cx="320" cy="230" r="220" fill="url(#glow)"/>
+  <!-- Flowing acoustic soundwaves -->
+  <path d="M72 252c44-52 88-52 132 0s88 52 132 0 88-52 132 0 66 36 100 0" fill="none" stroke="#5B89B5" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>
+  <path d="M96 286c48-36 96-36 144 0s96 36 144 0 96-36 144 0" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <!-- Concentric vocal resonance rings -->
+  <circle cx="320" cy="182" r="108" fill="none" stroke="#FFFFFF" stroke-opacity=".8" stroke-width="2"/>
+  <circle cx="320" cy="182" r="144" fill="none" stroke="#5B89B5" stroke-opacity=".28" stroke-width="2" stroke-dasharray="6 8"/>
+  <!-- Studio condenser microphone -->
+  <g transform="translate(320 220)">
+    <!-- Capsule head -->
+    <rect x="-46" y="-128" width="92" height="126" rx="46" fill="url(#micHead)" stroke="#172B4D" stroke-width="3.5"/>
+    <!-- Grille mesh lines -->
+    <path d="M-38 -88h76M-42 -68h84M-38 -48h76M-30 -108h60" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="-48" y="-70" width="96" height="10" rx="5" fill="#172B4D"/>
+    <!-- U-mount cradle -->
+    <path d="M-66 -46v26a66 66 0 0 0 132 0v-26" fill="none" stroke="#172B4D" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="-66" cy="-46" r="8" fill="#5B89B5" stroke="#172B4D" stroke-width="2.5"/>
+    <circle cx="66" cy="-46" r="8" fill="#5B89B5" stroke="#172B4D" stroke-width="2.5"/>
+    <!-- Stand stem & base -->
+    <rect x="-12" y="46" width="24" height="110" rx="8" fill="url(#micBody)"/>
+    <ellipse cx="0" cy="166" rx="76" ry="16" fill="#172B4D"/>
+    <ellipse cx="0" cy="163" rx="60" ry="10" fill="#5B89B5" opacity=".45"/>
+  </g>
+  <!-- Floating musical notes -->
+  <g fill="#172B4D">
+    <path d="M166 144v54a14 14 0 1 1-8-12.6V132l44-10v48a14 14 0 1 1-8-12.6v-26z"/>
+    <path d="M478 134v48a13 13 0 1 1-8-12v-42l26-6v12z" fill="#5B89B5"/>
+  </g>
+  <path d="M498 258c2 10 6 15 16 17-10 2-14 7-16 17-2-10-6-15-16-17 10-2 14-7 16-17z" fill="#FFFFFF"/>
+</svg>

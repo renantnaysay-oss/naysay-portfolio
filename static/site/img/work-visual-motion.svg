@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" width="1200" height="780">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2F9FD"/>
+      <stop offset="0.55" stop-color="#D7EEFA"/>
+      <stop offset="1" stop-color="#A7D8F0"/>
+    </linearGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#172B4D" flood-opacity=".24"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="780" fill="url(#bg)"/>
+  <!-- Main Creative Suite Canvas & Timeline -->
+  <g filter="url(#sh)">
+    <rect x="160" y="96" width="880" height="588" rx="32" fill="#172B4D"/>
+    <rect x="184" y="120" width="832" height="540" rx="20" fill="#F8FCFF"/>
+  </g>
+  <!-- Upper Preview Canvas -->
+  <rect x="214" y="150" width="540" height="310" rx="16" fill="#D9EFFB" stroke="#5B89B5" stroke-width="2" stroke-dasharray="8 6"/>
+  <circle cx="484" cy="305" r="94" fill="#FFFFFF" opacity=".88"/>
+  <polygon points="466,272 466,338 524,305" fill="#172B4D"/>
+  <!-- Right Layers & Color Grading Panel -->
+  <rect x="776" y="150" width="210" height="310" rx="16" fill="#FFFFFF" stroke="#A7D8F0" stroke-width="2"/>
+  <rect x="798" y="174" width="96" height="12" rx="6" fill="#172B4D"/>
+  <rect x="798" y="204" width="166" height="52" rx="12" fill="#A7D8F0" opacity=".45"/>
+  <rect x="810" y="216" width="38" height="28" rx="6" fill="#172B4D"/>
+  <rect x="860" y="225" width="84" height="10" rx="5" fill="#172B4D"/>
+  <rect x="798" y="268" width="166" height="52" rx="12" fill="#F2F9FD"/>
+  <rect x="810" y="280" width="38" height="28" rx="6" fill="#5B89B5"/>
+  <rect x="860" y="289" width="72" height="10" rx="5" fill="#5B89B5"/>
+  <rect x="798" y="332" width="166" height="52" rx="12" fill="#F2F9FD"/>
+  <rect x="810" y="344" width="38" height="28" rx="6" fill="#A7D8F0"/>
+  <rect x="860" y="353" width="64" height="10" rx="5" fill="#5B89B5"/>
+  <!-- Multi-track Video & Audio Timeline -->
+  <rect x="214" y="482" width="772" height="148" rx="16" fill="#FFFFFF" stroke="#A7D8F0" stroke-width="2"/>
+  <rect x="238" y="508" width="200" height="26" rx="8" fill="#172B4D"/>
+  <rect x="448" y="508" width="280" height="26" rx="8" fill="#5B89B5"/>
+  <rect x="738" y="508" width="216" height="26" rx="8" fill="#172B4D"/>
+  <rect x="274" y="546" width="310" height="26" rx="8" fill="#A7D8F0"/>
+  <rect x="596" y="546" width="260" height="26" rx="8" fill="#5B89B5" opacity=".6"/>
+  <!-- Audio waveform line -->
+  <path d="M238 598c24-12 36 12 60 0s36-14 60 0 36 12 60-2 36-10 60 2 36 12 60-2 36-12 60 0 36 10 60-2 36-10 60 2 36 10 60 0 36-10 60 0 36 10 60 0" fill="none" stroke="#5B89B5" stroke-width="4" stroke-linecap="round"/>
+  <!-- Playhead -->
+  <path d="M560 488v136" stroke="#172B4D" stroke-width="3"/>
+  <polygon points="550,484 570,484 560,498" fill="#172B4D"/>
+</svg>

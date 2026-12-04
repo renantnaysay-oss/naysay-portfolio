@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F3FAFE"/>
+      <stop offset="0.55" stop-color="#D9EFFB"/>
+      <stop offset="1" stop-color="#A7D8F0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".48" r=".5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5B89B5"/>
+      <stop offset="1" stop-color="#172B4D"/>
+    </linearGradient>
+    <clipPath id="strings">
+      <ellipse cx="300" cy="176" rx="72" ry="92"/>
+    </clipPath>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <circle cx="320" cy="236" r="220" fill="url(#glow)"/>
+  <ellipse cx="320" cy="414" rx="140" ry="15" fill="#172B4D" opacity=".13"/>
+  <!-- Flight trajectory curve -->
+  <path d="M138 328c64-130 184-184 316-112" fill="none" stroke="#5B89B5" stroke-width="2.5" stroke-dasharray="7 7" opacity=".65"/>
+  <!-- Badminton Racket -->
+  <g transform="rotate(-26 300 245)">
+    <ellipse cx="300" cy="176" rx="72" ry="92" fill="#FFFFFF" fill-opacity=".68"/>
+    <g clip-path="url(#strings)" stroke="#5B89B5" stroke-opacity=".55" stroke-width="1.6">
+      <path d="M236 70v220M250 70v220M264 70v220M278 70v220M292 70v220M306 70v220M320 70v220M334 70v220M348 70v220M362 70v220"/>
+      <path d="M216 96h170M216 110h170M216 124h170M216 138h170M216 152h170M216 166h170M216 180h170M216 194h170M216 208h170M216 222h170M216 236h170M216 250h170"/>
+    </g>
+    <ellipse cx="300" cy="176" rx="76" ry="96" fill="none" stroke="url(#navy)" stroke-width="11"/>
+    <path d="M282 268l14 40h8l14-40" fill="none" stroke="#172B4D" stroke-width="7" stroke-linejoin="round"/>
+    <rect x="296" y="305" width="8" height="62" rx="4" fill="#5B89B5"/>
+    <rect x="287" y="362" width="26" height="82" rx="11" fill="#172B4D"/>
+    <path d="M287 378l26 9M287 394l26 9M287 410l26 9M287 426l26 9" stroke="#A7D8F0" stroke-opacity=".5" stroke-width="3.5"/>
+  </g>
+  <!-- Crisp Shuttlecock -->
+  <g transform="translate(442 292) rotate(30)">
+    <path d="M-24 38L-46 -58h92L24 38z" fill="#FFFFFF" stroke="#5B89B5" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M-12 38l-14-96M0 38v-96M12 38l14-96" stroke="#5B89B5" stroke-opacity=".6" stroke-width="2"/>
+    <ellipse cx="0" cy="-58" rx="46" ry="9" fill="#F2F9FD" stroke="#5B89B5" stroke-width="2.2"/>
+    <path d="M-34 -12h68M-29 8h58" stroke="#A7D8F0" stroke-width="4"/>
+    <rect x="-25" y="34" width="50" height="10" rx="4" fill="#5B89B5"/>
+    <path d="M-24 44a24 24 0 0 0 48 0z" fill="#172B4D"/>
+  </g>
+  <path d="M486 108c2 11 7 16 18 18-11 2-16 7-18 18-2-11-7-16-18-18 11-2 16-7 18-18z" fill="#FFFFFF"/>
+  <circle cx="152" cy="148" r="6" fill="#5B89B5" opacity=".7"/>
+</svg>
